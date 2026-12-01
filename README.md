@@ -1,7 +1,8 @@
-alesforce MCP Server
+****Salesforce MCP Server****
+
 A comprehensive Model Context Protocol (MCP) server that provides seamless Salesforce integration for AI development tools like Claude Desktop, Cline, and other MCP-compatible clients.
 
-🚀 Features
+**🚀 Features**
 17 Comprehensive Tools
 🔍 Query & Search Tools
 execute-soql - Execute SOQL queries with auto-bulk switching and pagination
